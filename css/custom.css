@@ -1,0 +1,125 @@
+:root {
+    --brand-dark: #0B1426;
+    --brand-secondary: #172A46;
+    --brand-accent: #C6A15B;
+    --brand-light: #F8F9FC;
+    --brand-text: #243247;
+}
+
+#mainNav {
+    background-color: var(--brand-dark);
+}
+
+#mainNav .navbar-brand,
+#mainNav .navbar-nav .nav-link:hover,
+#mainNav .navbar-nav .nav-link.active,
+.text-primary {
+    color: var(--brand-accent) !important;
+}
+
+.btn-primary {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-secondary);
+    border-color: var(--brand-secondary);
+    color: white;
+}
+
+.bg-primary {
+    background-color: var(--brand-accent) !important;
+}
+header.masthead {
+    background-image: url("../assets/img/hero-move.png");
+    background-position: center;
+    background-size: cover;
+}
+/* Personal portfolio overrides. Keep the Bootstrap theme separate. */
+:root {
+    --brand-tech: #38BDF8;
+    --bs-body-color: var(--brand-text);
+    --bs-link-color: #16658a;
+    --bs-link-hover-color: #0b4160;
+}
+body { color: var(--brand-text); }
+#mainNav, #mainNav.navbar-shrink { background: var(--brand-dark); }
+#mainNav .navbar-brand { color: #fff !important; font-weight: 800; letter-spacing: .12em; }
+#mainNav .navbar-brand span, .footer-brand { color: var(--brand-accent); }
+#mainNav .navbar-toggler { background-color: var(--brand-accent); color: var(--brand-dark); border: 0; }
+#mainNav .navbar-nav .nav-item .nav-link { font-size: .82rem; }
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link.active { color: var(--brand-accent); }
+.page-section { padding: 6rem 0; scroll-margin-top: 68px; }
+.page-section .section-heading { color: var(--brand-dark); }
+.page-section .section-subheading { margin-bottom: 3.5rem; font-size: 1.12rem; font-style: italic; }
+.bg-light { background-color: var(--brand-light) !important; }
+header.masthead {
+    background-image: linear-gradient(rgba(5,12,24,.18),rgba(5,12,24,.43)), url("../assets/img/hero-move.png");
+    background-position: center;
+    background-size: cover;
+    min-height: min(790px, 100svh);
+    display: grid;
+    place-items: center;
+    padding: 8rem 0 5rem;
+}
+header.masthead .masthead-heading { margin: .5rem 0 1.35rem; font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.05; letter-spacing: .025em; }
+header.masthead .masthead-subheading { max-width: 850px; margin: 0 auto 2.25rem; font-size: clamp(1.15rem,2.7vw,2.1rem); line-height: 1.45; }
+.hero-kicker { color: #e6cc9a; font-family: Montserrat,system-ui,sans-serif; font-size: .8rem; letter-spacing: .19em; text-transform: uppercase; font-weight: 700; }
+.hero-actions,.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .85rem; }
+.btn-primary { --bs-btn-bg: var(--brand-accent); --bs-btn-border-color: var(--brand-accent); --bs-btn-color: var(--brand-dark); --bs-btn-hover-bg: #d9ba80; --bs-btn-hover-border-color: #d9ba80; --bs-btn-hover-color: var(--brand-dark); --bs-btn-active-bg: #ae8c4d; --bs-btn-active-border-color: #ae8c4d; font-weight: 700; }
+.btn-primary:hover { background: #d9ba80; border-color: #d9ba80; color: var(--brand-dark); }
+.btn-outline-primary { --bs-btn-color: #16658a; --bs-btn-border-color: #16658a; --bs-btn-hover-bg: #16658a; --bs-btn-hover-border-color: #16658a; }
+.btn-xl { font-size: .93rem; padding: 1.05rem 1.65rem; }
+.expertise-icon { display: grid; place-items: center; background: var(--brand-dark); color: var(--brand-accent); border-radius: 50%; margin: 0 auto; width: 86px; height: 86px; font: 700 2.5rem system-ui,sans-serif; }
+#portfolio .portfolio-item { border: 1px solid #e3e8ef; border-radius: 12px; overflow: hidden; background: white; box-shadow: 0 6px 18px #172a4609; }
+#portfolio .portfolio-link .project-image { width: 100%; aspect-ratio: 3/2; object-fit: cover; display:block; }
+#portfolio .portfolio-item .portfolio-link .portfolio-hover { inset: 0; background: rgba(11,20,38,.85); color: white; }
+#portfolio .portfolio-link:focus-visible .portfolio-hover { opacity: 1; }
+#portfolio .portfolio-caption { min-height: 118px; }
+#portfolio .portfolio-caption .portfolio-caption-heading { font-size: 1.25rem; }
+#portfolio .portfolio-caption .portfolio-caption-subheading { font-size: .94rem; }
+.timeline .timeline-image { background: var(--brand-dark); border-color: #e3e8ef; display: grid; place-items: center; color: var(--brand-accent); font-weight: 800; font-size: clamp(.65rem,1.6vw,1rem); }
+.team-member img { object-fit: cover; object-position: center 32%; border-color: #e4d5b9; }
+.about-headline { font-size: clamp(1.65rem,3.4vw,2.5rem); color: var(--brand-dark); line-height: 1.2; margin-bottom: 1.35rem; }
+.about-row { max-width: 1120px; margin-left: auto; margin-right: auto; }
+.app-feature { display: flex; align-items: center; padding: 2rem; gap: 1.5rem; border: 1px solid #dbe3ec; border-radius: 14px; max-width: 960px; box-shadow: 0 10px 32px #0b142609; }
+.app-symbol { width: 82px; height: 82px; flex: 0 0 82px; background: var(--brand-dark); color: var(--brand-tech); display: grid; place-items: center; font-size: 1.65rem; font-weight: 800; border-radius: 14px; letter-spacing: -.08em; }
+.app-copy { flex: 1; }
+.app-meta { color: #16658a; font: 700 .72rem/1.5 system-ui,sans-serif; letter-spacing: .1em; }
+.app-feature h3 { margin: .35rem 0; color: var(--brand-dark); }
+.app-feature .btn { white-space: nowrap; }
+section#contact { background: var(--brand-dark); background-image: none; color: #e9eef5; }
+section#contact .section-heading { color: white; }
+.contact-email { color: #e6cc9a; text-decoration: none; overflow-wrap: anywhere; }
+.contact-email:hover { color: white; }
+.footer-brand { font-weight: 800; letter-spacing: .15em; text-decoration: none; }
+.portfolio-modal .close-modal { border: 0; background: transparent; cursor: pointer; }
+.portfolio-modal .modal-body .modal-project-image { max-height: 300px; width: auto; max-width: 100%; border-radius: 10px; }
+.project-details { text-align: left; max-width: 680px; margin: 0 auto 1.8rem; }
+.project-details li { margin-bottom: .4rem; }
+.info-page { background: var(--brand-light); }
+.info-shell { max-width: 750px; padding: 4rem 1.4rem; }
+.back-link { text-decoration: none; font-weight: 600; }
+.download-page { min-height: 100vh; background: var(--brand-dark); }
+.download-shell { display: grid; place-items: center; min-height: 100vh; padding: 1.25rem; }
+.download-card { width: min(100%,620px); background: #fff; border-radius: 18px; padding: clamp(1.5rem, 5vw,3rem); box-shadow: 0 18px 55px #0004; }
+.download-brand { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.download-brand h1 { font-size: clamp(1.7rem,5vw,2.6rem); color: var(--brand-dark); }
+.download-motto { font-style: italic; color: #586576; }
+.release-info { display:grid; grid-template-columns: repeat(3,1fr); gap: .8rem; background: #f3f6fa; border-radius: 10px; margin: 1.5rem 0; padding: 1rem; }
+.release-info span { display:block; font-size:.75rem; color:#596679; }
+.release-info strong { display:block; font-size:.9rem; margin-top:.25rem; }
+.download-button { padding: .95rem; }
+@media(max-width: 767px) {
+    .page-section { padding: 4rem 0; }
+    header.masthead { min-height: 640px; background-position: center; }
+    .hero-kicker { font-size: .68rem; letter-spacing: .11em; }
+    .hero-actions .btn { width: min(100%,260px); }
+    .app-feature { flex-direction: column; align-items: flex-start; padding: 1.4rem; gap: 1rem; }
+    .app-feature .btn { width: 100%; }
+    .release-info { grid-template-columns: 1fr; }
+}
+@media(prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
