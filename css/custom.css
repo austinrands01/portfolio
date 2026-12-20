@@ -123,3 +123,12 @@ section#contact .section-heading { color: white; }
     .release-info { grid-template-columns: 1fr; }
 }
 @media(prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
+
+/* RandsHQ brand lockup */
+#mainNav .navbar-brand { display: flex; align-items: center; padding: 0; }
+#mainNav .navbar-brand img { display: block; height: 56px; width: auto; max-width: 100%; object-fit: contain; }
+#mainNav.navbar-shrink .navbar-brand img { height: 44px; }
+@media (max-width: 991.98px) {
+    #mainNav .navbar-brand img, #mainNav.navbar-shrink .navbar-brand img { height: 44px; }
+}
+.footer-brand { letter-spacing: .025em; }
