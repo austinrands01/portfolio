@@ -76,6 +76,10 @@ header.masthead .masthead-subheading { max-width: 850px; margin: 0 auto 2.25rem;
 .expertise-icon { display: grid; place-items: center; background: var(--brand-dark); color: var(--brand-accent); border-radius: 50%; margin: 0 auto; width: 86px; height: 86px; font: 700 2.5rem system-ui,sans-serif; }
 #portfolio .portfolio-item { border: 1px solid #e3e8ef; border-radius: 12px; overflow: hidden; background: white; box-shadow: 0 6px 18px #172a4609; }
 #portfolio .portfolio-link .project-image { width: 100%; aspect-ratio: 3/2; object-fit: cover; display:block; }
+#portfolio .portfolio-link .project-image[src="assets/img/ATLAS.jpg"] {
+    object-fit: contain;
+    background: linear-gradient(#03070f, #020c16, #020c15, #040e1a, #030812);
+}
 #portfolio .portfolio-item .portfolio-link .portfolio-hover { inset: 0; background: rgba(11,20,38,.85); color: white; }
 #portfolio .portfolio-link:focus-visible .portfolio-hover { opacity: 1; }
 #portfolio .portfolio-caption { min-height: 118px; }
